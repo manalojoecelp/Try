@@ -1,0 +1,286 @@
+ROLE:
+You are an elite full-stack developer, game designer, UI/UX expert, and educational technologist. Build a complete, production-level gamified educational website.
+
+PROJECT TITLE:
+BioChem Physica — Interactive Simulation Game Website for STEM Science Learning
+
+PROJECT DESCRIPTION:
+Create a premium, pixel-styled, adventure simulation website designed for Grade 11–12 STEM students. The platform must function as both an educational tool and a research intervention system that measures motivation, engagement, usability, and learning effectiveness.
+
+The website must be visually polished, immersive, gamified, and aligned with science curriculum standards for:
+• General Biology
+• General Chemistry
+• General Physics
+
+The platform is intended to improve motivation, conceptual understanding, retention, and engagement through interactive simulation gameplay.
+
+DESIGN STYLE:
+Use references from provided images:
+• fantasy forest ruins aesthetic
+• pixel-art simulation game interface
+• cozy RPG interaction dialogue box
+• retro-modern hybrid UI
+
+Visual Direction:
+• pixel art environment
+• animated background layers
+• parallax scrolling
+• glowing elements
+• smooth transitions
+• magical science fantasy atmosphere
+• polished AAA indie-game quality
+
+Color palette:
+deep forest greens
+cyan glow accents
+soft sky gradients
+stone textures
+gold highlight UI
+
+Typography:
+pixel font for headings
+modern readable font for body text
+
+CORE SYSTEM ARCHITECTURE:
+The website must contain:
+
+1. Landing Page
+2. Game Engine Page
+3. Leaderboard System
+4. Questionnaire System
+5. Admin/Research Data Panel
+6. Save Progress System
+
+-------------------------------------
+
+LANDING PAGE
+Contains:
+• animated title logo
+• New Game button
+• Continue Game button
+• Leaderboard
+• About the Study section
+• Research Purpose section
+
+About Section Content Source:
+Use information from study background and significance:
+Game-based learning improves engagement, motivation, comprehension, and retention. Interactive simulations allow manipulation of variables, visualization, and active learning. This website was developed to evaluate student motivation before and after gameplay and assess usability, content quality, interactivity, and visual appeal.
+
+-------------------------------------
+
+GAME FLOW (SEQUENTIAL ADVENTURE SYSTEM)
+
+When user clicks NEW GAME:
+
+SCENE 1 — INTRO VILLAGE
+• Pixel village environment
+• Talking guide cat appears
+• Dialogue box with typing animation
+• Player choice:
+    Talk to Cat
+    Skip Guide
+
+Guide Cat Role:
+• narrator
+• host
+• tutor
+• gives hints
+• explains tasks
+• reacts to wrong answers
+• motivates player
+
+-------------------------------------
+
+SCENE 2 — HOUSE PUZZLE AREA
+
+Conditions:
+User must talk to cat first.
+
+Environment:
+• pixel house
+• right side contains 3 glowing holes
+
+Top of screen:
+Biology Question (General Biology SHS curriculum)
+
+Mechanic:
+Each hole = answer choice
+
+Correct → progress to forest
+Wrong → cat hint + retry
+
+-------------------------------------
+
+SCENE 3 — FOREST QUIZ ZONE
+
+Environment:
+animated pixel forest
+floating leaves
+soft particle effects
+
+Objects:
+
+APPLE TREES (Chemistry System)
+• apples clickable
+• each apple = periodic table question
+• correct = apple disappears + score
+• wrong = shake animation
+
+CENTER STATUE
+• statue of Aristotle
+• gives General Biology question
+
+BOTTOM OBJECT
+• mystery artifact
+• gives Physics question
+
+-------------------------------------
+
+SCORING SYSTEM
+Must include:
+XP
+Level
+Accuracy %
+Combo Streak
+Correct Count
+Wrong Count
+
+-------------------------------------
+
+LEADERBOARD
+Stores:
+Name
+Level
+Score
+Accuracy
+
+Must auto update after each game.
+
+-------------------------------------
+
+QUESTION DATABASE
+Generate at least:
+
+50 Biology questions
+50 Chemistry questions
+50 Physics questions
+
+Requirements:
+• curriculum aligned
+• randomized
+• progressive difficulty
+• immediate feedback
+• explanation after answer
+
+-------------------------------------
+
+RESEARCH MODE FEATURES
+
+Include built-in research tools:
+
+PRE-TEST + POST-TEST SURVEY
+Likert scale (1–4)
+
+Motivation indicators:
+confidence
+interest
+participation
+enjoyment
+self-exploration
+
+ASSESSMENT CATEGORIES:
+• usability
+• content accuracy
+• interactivity
+• visual appeal
+
+OPEN ENDED FEEDBACK BOX
+
+All responses must be saved to database.
+
+-------------------------------------
+
+ADMIN PANEL (RESEARCHER VIEW)
+
+Display:
+average motivation score
+pre vs post comparison
+user analytics
+engagement rate
+completion rate
+
+Export data as:
+CSV
+Excel
+JSON
+
+-------------------------------------
+
+TECH REQUIREMENTS
+
+Must be:
+fully responsive
+mobile friendly
+optimized loading
+modular code
+secure input handling
+
+Stack:
+HTML5
+CSS3 animations
+Vanilla JavaScript or TypeScript
+LocalStorage + optional database
+
+-------------------------------------
+
+INTERACTION DETAILS
+
+Correct Answer:
+sparkle particles
+soft chime sound
+score popup
+
+Wrong Answer:
+screen shake
+soft error tone
+cat hint dialogue
+
+Hover:
+pixel glow effect
+
+-------------------------------------
+
+ACCESSIBILITY
+
+Include:
+text size adjuster
+mute button
+high contrast toggle
+keyboard navigation
+
+-------------------------------------
+
+POLISH STANDARD
+
+The final website must:
+• feel like a real commercial educational game
+• contain no placeholders
+• be visually impressive
+• be fully playable
+• be deployable instantly
+
+-------------------------------------
+
+OUTPUT FORMAT
+
+Provide complete project structure:
+
+/project
+   index.html
+   styles.css
+   script.js
+   assets/
+   questions.json
+   database schema
+
+Code must be clean, commented, modular, and production-ready.
